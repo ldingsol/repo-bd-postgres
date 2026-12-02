@@ -32,6 +32,6 @@ WHERE c.email = 'carlos.mendoza@example.com'
       SELECT 1
       FROM sales.order_items oi
       WHERE oi.order_id = o.order_id
-        AND oi.product_id = p.product_i
+        AND oi.product_id = p.product_id
     
   );
